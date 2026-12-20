@@ -1,6 +1,6 @@
 # VapeDisplay
 
-An Arduino library for a 6-pin charlieplexed LED vape display with two digits, four bars, a four-piece frame, a percent icon and a charging icon.
+An Arduino library for a pretty popular in cheap vapes 6-pin charlieplexed LED vape display with two digits, four bars, a four-piece frame, a percent icon and a charging icon.
 
 It shows numbers from 0 to 99, a 0-4 bar level, and lets you control every one of the 24 segments individually.
 
