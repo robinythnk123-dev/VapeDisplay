@@ -1,5 +1,5 @@
 # VapeDisplay
-Made by Claude (i'm lazy)
+Thr library was made by Claude (i'm lazy)
 
 An Arduino library for a pretty popular in cheap vapes 6-pin charlieplexed LED vape display with two digits, four bars, a four-piece frame, a percent icon and a charging icon.
 
